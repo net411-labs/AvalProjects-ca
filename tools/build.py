@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_URL = "https://www.avalprojects.ca"
 PHONE = "604.562.4004"
 PHONE_TEL = "+16045624004"
-EMAIL = "info@avalprojects.com"
+EMAIL = "info@avalprojects.ca"
 # Estimate requests are emailed to this address by FormSubmit (free, no account).
 # The very first request triggers a one-time "activate this form" email to it.
 FORM_EMAIL = EMAIL

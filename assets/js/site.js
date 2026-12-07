@@ -150,7 +150,7 @@
           } else { throw new Error(res.j && res.j.message); }
         })
         .catch(function () {
-          say("Sorry, that didn't send. Please call 604.562.4004 or email info@avalprojects.com.", "err");
+          say("Sorry, that didn't send. Please call 604.562.4004 or email info@avalprojects.ca.", "err");
         })
         .then(function () { if (btn) { btn.disabled = false; btn.textContent = label; } });
     });

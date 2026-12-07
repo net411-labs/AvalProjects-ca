@@ -21,7 +21,7 @@ and commit the regenerated pages. To preview locally, run `python3 -m http.serve
 
 ## Estimate form
 
-The form on the Contact page sends requests by email through [FormSubmit](https://formsubmit.co) to `info@avalprojects.com`. The first time someone submits it, FormSubmit sends an activation email to that address. Click the link in it once, and every request after that arrives in the inbox. To use a different address, change `FORM_EMAIL` in `tools/build.py` and rebuild.
+The form on the Contact page sends requests by email through [FormSubmit](https://formsubmit.co) to `info@avalprojects.ca`. The first time someone submits it, FormSubmit sends an activation email to that address. Click the link in it once, and every request after that arrives in the inbox. To use a different address, change `FORM_EMAIL` in `tools/build.py` and rebuild.
 
 ## Publishing with GitHub Pages
 
